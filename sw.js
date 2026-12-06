@@ -5,8 +5,10 @@ const FILES = [
   '/style.css',
   '/config.js',
   '/app.js',
+  '/cv.js',
   '/favicon.png',
   '/3party/telegram.png',
+  '/3party/jspdf.umd.min.js',
 ];
 
 self.addEventListener('install', e => {
